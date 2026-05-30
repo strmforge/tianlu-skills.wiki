@@ -31,6 +31,7 @@ Tianlu is not just a list of skills. It is a method system: methods enter throug
 - Evidence and eval
 - Install and supply chain
 - MCP, tools, and authorization
+- Memory and learning
 
 ## Repository
 
