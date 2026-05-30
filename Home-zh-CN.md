@@ -23,6 +23,15 @@ index = 序
 
 天箓不是一个 skill 清单，而是一套方法系统：新方法从 incubator 进入，被标注适用域，通过 index 建立关系，经 adapters 落地，并由 eval 验证。
 
+## 当前种子法族
+
+- Agent 编排
+- 浏览器与运行时
+- CI 与 DevOps 工作流
+- 证据与验法
+- 安装与供应链
+- MCP、工具与授权
+
 ## 仓库
 
 主仓库：https://github.com/strmforge/tianlu-skills

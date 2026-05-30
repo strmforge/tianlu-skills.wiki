@@ -23,6 +23,15 @@ index = order
 
 Tianlu is not just a list of skills. It is a method system: methods enter through incubation, receive scope, connect through indexes, get packaged by adapters, and are validated by evals.
 
+## Current Seed Law Families
+
+- Agent orchestration
+- Browser and runtime
+- CI and DevOps workflows
+- Evidence and eval
+- Install and supply chain
+- MCP, tools, and authorization
+
 ## Repository
 
 Main repository: https://github.com/strmforge/tianlu-skills
