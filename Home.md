@@ -23,6 +23,16 @@ index = order
 
 Tianlu is not just a list of skills. It is a method system: methods enter through incubation, receive scope, connect through indexes, get packaged by adapters, and are validated by evals.
 
+## Method Cycle
+
+```text
+absorb scoped input -> generate neutral method -> compose scoped variant -> absorb scoped input
+```
+
+The cycle starts with scoped material: a repo, incident, runtime, tool, project, or task. Tianlu absorbs it as evidence-bearing input, generates a neutral reusable method by extracting the mechanism and containing local bias, then composes neutral methods into a new scoped variant for practical use. That scoped variant can later re-enter the system as fresh input when its source, scope, evidence, and boundaries remain visible.
+
+Neutrality is the reusable middle of the cycle, not the final destination. Scoped variants are useful because they fit real contexts; they become risky only when they hide their scope or claim universal status without evidence review.
+
 ## Current Seed Law Families
 
 - Agent orchestration
