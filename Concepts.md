@@ -4,6 +4,16 @@
 
 Source principles. Dao defines how methods enter, mature, conflict, get promoted, or retire.
 
+## Method Generation
+
+Tianlu treats methods as a generation system:
+
+```text
+absorb signals -> generalize reusable methods -> compose scoped variants
+```
+
+Signals are candidate material, not authority. General methods are reusable building blocks, not endpoints. Variants can be created for runtimes, projects, organizations, machines, or tasks when their source, scope, evidence, and boundaries remain visible.
+
 ## Laws
 
 The method collection. Laws are concrete reusable methods with declared scope, evidence, failure modes, and boundaries.
