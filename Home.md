@@ -34,6 +34,8 @@ The cycle starts with scoped material: a repo, incident, runtime, tool, project,
 
 Neutrality is the reusable middle of the cycle, not the final destination. Scoped variants are useful because they fit real contexts; they become risky only when they hide their scope or claim universal status without evidence review.
 
+The cycle is not one-way promotion. It is a circle: absorb scoped input, generate neutral method, compose scoped variant, then let useful practice return as new scoped input.
+
 See [Method Cycle](Method-Cycle) for the phase invariants.
 
 ## Current Seed Law Families

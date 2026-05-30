@@ -10,6 +10,14 @@ The loop starts and ends in scoped form. At entry, scoped material is absorbed f
 
 The scoped variant is not a failure of neutrality. It is the practical output of neutrality. It becomes unsafe only when it hides its scope, loses provenance, or claims universal status without neutral generation and evidence review.
 
+The circle has three active motions:
+
+- Absorb: carry scoped or biased source material without pretending it is already general.
+- Generate: extract a neutral reusable method from that material.
+- Compose: recombine neutral methods into a new scoped variant for a concrete context.
+
+The composed variant returns to the absorb side as fresh scoped input after practice. The system is therefore not a one-way ladder from local to general. It is a circle where scoped practice can produce neutral methods, neutral methods can be recombined into scoped practice, and practice can become the next source.
+
 ## Phase Invariants
 
 | Phase | Role | Invariant |
