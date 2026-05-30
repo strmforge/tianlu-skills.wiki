@@ -16,6 +16,8 @@ Signals are candidate material, not authority. Most signals are already scoped b
 
 Scoped methods appear twice in the loop. At entry, scoped material is absorbed as evidence-bearing input. At exit, scoped material is a recombined variant built for a concrete context. The first carries practice into the system; the second carries neutral methods back into practice. The difference is role and scope, not rank.
 
+The loop is combinatorial. Many scoped sources can generate reusable neutral middle forms, and those neutral methods can be recombined into many new scoped variants. A variant can be valuable without being universal. It stays healthy when its provenance, scope, evidence, and boundaries remain inspectable enough for the next cycle.
+
 ## Laws
 
 The method collection. Laws are concrete reusable methods with declared scope, evidence, failure modes, and boundaries.
