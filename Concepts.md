@@ -14,6 +14,8 @@ absorb scoped input -> generate neutral methods -> compose scoped variants -> ab
 
 Signals are candidate material, not authority. Most signals are already scoped by an event, runtime, project, tool, or task. Generation turns scoped material into a neutral reusable method by extracting the mechanism and removing or containing local bias. Neutrality means plasticity: the method has not been fixed to one concrete context. Neutral methods can then be recombined into scoped variants for runtimes, projects, organizations, machines, or tasks when their source, scope, evidence, and boundaries remain visible. A scoped variant is intentionally biased toward its context and can later become new scoped input, so method generation is an open loop: scoped input, neutral method, scoped variant, then scoped input again.
 
+Scoped methods appear twice in the loop. At entry, scoped material is absorbed as evidence-bearing input. At exit, scoped material is a recombined variant built for a concrete context. The first carries practice into the system; the second carries neutral methods back into practice. The difference is role and scope, not rank.
+
 ## Laws
 
 The method collection. Laws are concrete reusable methods with declared scope, evidence, failure modes, and boundaries.
