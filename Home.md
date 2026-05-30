@@ -36,6 +36,7 @@ Tianlu is not just a list of skills. It is a method system: methods enter throug
 ## Current Housekeeping
 
 - Local skill inventory: https://github.com/strmforge/tianlu-skills/blob/main/docs/local-skill-inventory.md
+- Skill role catalog: https://github.com/strmforge/tianlu-skills/blob/main/docs/skill-role-catalog.md
 - Codex feed-to-method adapter: https://github.com/strmforge/tianlu-skills/blob/main/adapters/codex/feed-to-method.md
 
 ## Repository

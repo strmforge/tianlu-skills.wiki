@@ -36,6 +36,7 @@ index = 序
 ## 当前整理
 
 - 本地 skill 盘点：https://github.com/strmforge/tianlu-skills/blob/main/docs/local-skill-inventory.md
+- Skill 作用目录：https://github.com/strmforge/tianlu-skills/blob/main/docs/skill-role-catalog.md
 - Codex 信息流到方法适配：https://github.com/strmforge/tianlu-skills/blob/main/adapters/codex/feed-to-method.md
 
 ## 仓库
