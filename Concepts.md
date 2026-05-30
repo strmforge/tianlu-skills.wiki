@@ -22,6 +22,8 @@ The loop is circular, not a one-way ascent. Scoped variants enter as material, n
 
 In short: absorb carries scoped input, generate creates the neutral reusable middle, and compose turns that reusable middle back into scoped practice. The practice can then return as the next input.
 
+Absorb and compose are scoped phases; generate is the neutral phase between them. A composed variant is a new scoped form, not a finished universal method. If it later deserves broader use, it must re-enter the cycle and pass through neutral generation again.
+
 See [Method Cycle](Method-Cycle) for a compact phase table.
 
 ## Laws

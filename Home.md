@@ -36,6 +36,8 @@ Neutrality is the reusable middle of the cycle, not the final destination. Scope
 
 The cycle is not one-way promotion. It is a circle: absorb scoped input, generate neutral method, compose scoped variant, then let useful practice return as new scoped input.
 
+Absorb and compose are scoped phases. Generate is the neutral middle. A composed variant does not become broad law just because it was assembled from neutral methods; after use, it returns as scoped input for the next cycle.
+
 See [Method Cycle](Method-Cycle) for the phase invariants.
 
 ## Current Seed Law Families
