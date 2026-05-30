@@ -9,10 +9,10 @@ Source principles. Dao defines how methods enter, mature, conflict, get promoted
 Tianlu treats methods as a generation cycle:
 
 ```text
-absorb scoped signals -> generalize neutral methods -> compose scoped variants -> absorb again
+absorb scoped input -> extract neutral methods -> compose scoped variants -> absorb again
 ```
 
-Signals are candidate material, not authority. Most signals are already scoped by an event, runtime, project, tool, or task. Generalization extracts a neutral reusable method from that scoped material. Neutral methods can then be recombined into scoped variants for runtimes, projects, organizations, machines, or tasks when their source, scope, evidence, and boundaries remain visible. A scoped variant can later become a new scoped signal, so method generation is an open loop: scoped signal, neutral method, scoped variant, then scoped signal again.
+Signals are candidate material, not authority. Most signals are already scoped by an event, runtime, project, tool, or task. Generalization extracts a neutral reusable method from that scoped material by removing or containing local bias. Neutrality means plasticity: the method has not been fixed to one concrete context. Neutral methods can then be recombined into scoped variants for runtimes, projects, organizations, machines, or tasks when their source, scope, evidence, and boundaries remain visible. A scoped variant is intentionally biased toward its context and can later become new scoped input, so method generation is an open loop: scoped input, neutral method, scoped variant, then scoped input again.
 
 ## Laws
 
