@@ -20,6 +20,8 @@ The composed variant returns to the absorb side as fresh scoped input after prac
 
 The phase boundary is strict. Absorb receives scoped material, generate produces the neutral reusable middle, and compose creates scoped material again. A composed variant must not inherit broad-law status from neutral ingredients; it returns to the absorb side before any later generalization.
 
+Read the loop as scoped input, neutral generation, scoped recombination, and return. Scope is expected at the first and third positions. The safety requirement is not to remove all scoped variants, but to prevent scoped variants from skipping the neutral generation phase while claiming broad-law status.
+
 ## Phase Invariants
 
 | Phase | Role | Invariant |

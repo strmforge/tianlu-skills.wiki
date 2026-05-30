@@ -36,7 +36,7 @@
 
 ## Adapters：适配层
 
-面向具体运行时的打包方式，例如 Codex、Claude Code、Hermes 或未来 Agent 运行时。
+面向具体运行时的打包方式，例如 Codex、Claude Code、本地 Agent 框架或未来 Agent 运行时。
 
 ## Overlays：局部法脉
 

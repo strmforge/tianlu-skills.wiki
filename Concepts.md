@@ -36,7 +36,7 @@ The order layer. Index files route methods, map dependencies, record scope, and 
 
 ## Adapters
 
-Runtime-specific packaging for environments such as Codex, Claude Code, Hermes-style agents, or future runtimes.
+Runtime-specific packaging for environments such as Codex, Claude Code, local agent harnesses, or future runtimes.
 
 ## Overlays
 
