@@ -6,13 +6,13 @@ Source principles. Dao defines how methods enter, mature, conflict, get promoted
 
 ## Method Generation
 
-Tianlu treats methods as a generation system:
+Tianlu treats methods as a generation cycle:
 
 ```text
-absorb signals -> generalize reusable methods -> compose scoped variants
+absorb scoped signals -> generalize neutral methods -> compose scoped variants -> absorb again
 ```
 
-Signals are candidate material, not authority. General methods are reusable building blocks, not endpoints. Variants can be created for runtimes, projects, organizations, machines, or tasks when their source, scope, evidence, and boundaries remain visible. A scoped variant can later become a new signal, so method generation is an open loop: absorb, generalize, compose, and re-enter with provenance intact. A variant made for one event is inherently shaped by that event; it can rise only after that bias is named, removed, or contained.
+Signals are candidate material, not authority. Most signals are already scoped by an event, runtime, project, tool, or task. Generalization extracts a neutral reusable method from that scoped material. Neutral methods can then be recombined into scoped variants for runtimes, projects, organizations, machines, or tasks when their source, scope, evidence, and boundaries remain visible. A scoped variant can later become a new scoped signal, so method generation is an open loop: scoped signal, neutral method, scoped variant, then scoped signal again.
 
 ## Laws
 
