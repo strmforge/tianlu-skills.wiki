@@ -16,6 +16,8 @@ The circle has three active motions:
 - Generate: extract a neutral reusable method from that material.
 - Compose: recombine neutral methods into a new scoped variant for a concrete context.
 
+Absorb is scoped, generate is neutral, and compose is scoped again. The loop receives biased practice, produces a neutral reusable middle, then spends that middle into new biased practice. This is an open-ended combinatorial system, so the key safety rule is not to ban scoped variants but to keep phase boundaries visible.
+
 The composed variant returns to the absorb side as fresh scoped input after practice. The system is therefore not a one-way ladder from local to general. It is a circle where scoped practice can produce neutral methods, neutral methods can be recombined into scoped practice, and practice can become the next source.
 
 The phase boundary is strict. Absorb receives scoped material, generate produces the neutral reusable middle, and compose creates scoped material again. A composed variant must not inherit broad-law status from neutral ingredients; it returns to the absorb side before any later generalization.
