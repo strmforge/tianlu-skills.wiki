@@ -18,6 +18,8 @@ Scoped methods appear twice in the loop. At entry, scoped material is absorbed a
 
 The loop is combinatorial. Many scoped sources can generate reusable neutral middle forms, and those neutral methods can be recombined into many new scoped variants. A variant can be valuable without being universal. It stays healthy when its provenance, scope, evidence, and boundaries remain inspectable enough for the next cycle.
 
+The loop is circular, not a one-way ascent. Scoped variants enter as material, neutral generation extracts reusable plasticity, and composition spends that plasticity into a new scoped variant. Creation is recombination for a concrete context, so the output is scoped by design. Scope becomes a problem only when it is hidden or when a variant claims universal status without neutral generation and evidence review.
+
 ## Laws
 
 The method collection. Laws are concrete reusable methods with declared scope, evidence, failure modes, and boundaries.
