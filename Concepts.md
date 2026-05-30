@@ -12,7 +12,7 @@ Tianlu treats methods as a generation system:
 absorb signals -> generalize reusable methods -> compose scoped variants
 ```
 
-Signals are candidate material, not authority. General methods are reusable building blocks, not endpoints. Variants can be created for runtimes, projects, organizations, machines, or tasks when their source, scope, evidence, and boundaries remain visible.
+Signals are candidate material, not authority. General methods are reusable building blocks, not endpoints. Variants can be created for runtimes, projects, organizations, machines, or tasks when their source, scope, evidence, and boundaries remain visible. A scoped variant can later become a new signal, so method generation is an open loop: absorb, generalize, compose, and re-enter with provenance intact. A variant made for one event is inherently shaped by that event; it can rise only after that bias is named, removed, or contained.
 
 ## Laws
 
