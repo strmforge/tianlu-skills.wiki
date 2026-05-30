@@ -33,6 +33,11 @@ index = 序
 - MCP、工具与授权
 - 记忆与学习
 
+## 当前整理
+
+- 本地 skill 盘点：https://github.com/strmforge/tianlu-skills/blob/main/docs/local-skill-inventory.md
+- Codex 信息流到方法适配：https://github.com/strmforge/tianlu-skills/blob/main/adapters/codex/feed-to-method.md
+
 ## 仓库
 
 主仓库：https://github.com/strmforge/tianlu-skills
