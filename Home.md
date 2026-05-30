@@ -1,1 +1,28 @@
-Welcome to the tianlu-skills wiki!
+# Tianlu Skills Wiki
+
+Tianlu Skills is a neutral, layered method system for agent workflows.
+
+It records methods, scopes, dependencies, conflicts, adapters, overlays, and evals so agent workflow knowledge can evolve without being tied to one runtime or project.
+
+中文首页：[首页](Home-zh-CN)
+
+## Start Here
+
+- [Concepts](Concepts)
+- [Repository Structure](Repository-Structure)
+- [Contributing](Contributing)
+- [中文首页](Home-zh-CN)
+
+## Short Model
+
+```text
+dao   = source
+laws  = collection
+index = order
+```
+
+Tianlu is not just a list of skills. It is a method system: methods enter through incubation, receive scope, connect through indexes, get packaged by adapters, and are validated by evals.
+
+## Repository
+
+Main repository: https://github.com/strmforge/tianlu-skills
