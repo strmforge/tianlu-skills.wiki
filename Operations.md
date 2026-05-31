@@ -17,7 +17,7 @@ git diff --check
 Also run a private/source-name neutrality scan over:
 
 ```text
-README.md docs eval Tiandao laws index adapters overlays incubator scripts
+README.md docs eval tiandao laws index adapters overlays incubator scripts
 ```
 
 The scan should catch private project names, personal memory names, source-specific feed or repository names, local account details, credentials, and product-specific procedures that should not become neutral law.
