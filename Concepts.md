@@ -4,6 +4,8 @@
 
 Source principles for this method system. `tiandao/` defines how methods enter, mature, conflict, get promoted, or retire. It is the source layer for Tianlu methods, not a claim to contain every possible external philosophy or project system.
 
+The name `tiandao/` is intentional. It aligns this repository with the owner's broader subsystem convention, where each subsystem keeps a source-principles layer under the same name. It also avoids the broader term `dao/`, which can imply a larger philosophical scope than this method repository is meant to claim.
+
 ## Laws
 
 The method collection. Laws are concrete reusable methods with declared scope, evidence, failure modes, and boundaries.
