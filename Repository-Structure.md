@@ -2,7 +2,7 @@
 
 ```text
 tianlu-skills/
-|-- dao/        # Source principles: lifecycle, scope, promotion, conflicts
+|-- tiandao/   # Source principles: lifecycle, scope, promotion, conflicts
 |-- laws/       # Method collection: concrete reusable methods
 |-- index/      # Order: routing, dependencies, scope maps, conflicts
 |-- adapters/   # Runtime-specific packaging
@@ -15,7 +15,7 @@ tianlu-skills/
 
 ## Layer Rules
 
-- Put source principles in `dao/`.
+- Put source principles in `tiandao/`.
 - Put concrete reusable methods in `laws/`.
 - Put routing, dependencies, scopes, and conflicts in `index/`.
 - Put runtime-specific packaging in `adapters/`.
@@ -27,7 +27,7 @@ tianlu-skills/
 ## Cycle Placement
 
 - Scoped inputs enter through `incubator/`, reading notes, adapters, or overlays.
-- Neutral mechanisms are generated into `dao/` or `laws/` only after scope, evidence, failure modes, and boundaries are clear.
+- Neutral mechanisms are generated into `tiandao/` or `laws/` only after scope, evidence, failure modes, and boundaries are clear.
 - Relationships between methods are recorded in `index/`.
 - Scoped variants are packaged in `adapters/` or `overlays/`.
 - Evals decide whether a method should be promoted, retained, revised, or retired.

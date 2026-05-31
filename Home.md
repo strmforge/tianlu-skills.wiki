@@ -18,9 +18,9 @@ Chinese home: [Home zh-CN](Home-zh-CN)
 ## Short Model
 
 ```text
-dao   = source
-laws  = collection
-index = order
+tiandao = source
+laws    = collection
+index   = order
 ```
 
 Tianlu is not just a list of skills. It is a method system: methods enter through incubation, receive scope, connect through indexes, get packaged by adapters, and are validated by evals.

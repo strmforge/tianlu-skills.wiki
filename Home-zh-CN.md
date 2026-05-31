@@ -18,9 +18,9 @@ English home: [Home](Home)
 ## 三字模型
 
 ```text
-dao   = 源
-laws  = 集
-index = 序
+tiandao = 源
+laws    = 集
+index   = 序
 ```
 
 天箓不是 skill 清单，而是方法系统：新方法从孵化入口进入，被标注适用域，通过索引建立关系，经适配层落地，并由 eval 验证。

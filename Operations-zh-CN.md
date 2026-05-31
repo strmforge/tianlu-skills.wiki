@@ -17,7 +17,7 @@ git diff --check
 还要对以下范围做私有词和来源词中性扫描：
 
 ```text
-README.md docs eval dao laws index adapters overlays incubator scripts
+README.md docs eval Tiandao laws index adapters overlays incubator scripts
 ```
 
 扫描目标是防止私有项目名、个人记忆名、特定信息流或仓库来源名、本地账号细节、凭证、产品专属流程进入中性 law。

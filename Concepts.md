@@ -1,8 +1,8 @@
 # Concepts
 
-## Dao
+## Tiandao
 
-Source principles for this method system. `dao/` defines how methods enter, mature, conflict, get promoted, or retire. It is the source layer for Tianlu methods, not a claim to contain every possible external philosophy or project system.
+Source principles for this method system. `tiandao/` defines how methods enter, mature, conflict, get promoted, or retire. It is the source layer for Tianlu methods, not a claim to contain every possible external philosophy or project system.
 
 ## Laws
 
