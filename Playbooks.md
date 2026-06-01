@@ -29,6 +29,7 @@ Chinese mirror: [Playbooks zh-CN](Playbooks-zh-CN)
 - Learning Operations Planning: learning goals, materials, time constraints, and feedback into goal briefs, concept maps, study schedules, self-check templates, error-pattern tables, progress snapshots, and next-cycle adjustments without doing homework, exam, grading, diagnosis, or school-platform actions.
 - Local Store Operations Planning: local retail, restaurant, service, branch, or field-location signals into store snapshots, opening and closing checklists, stock watchlists, shift handoffs, review drafts, POS summaries, and next-shift plans without live system, money, customer, staff, or safety actions.
 - HR Recruiting Operations Planning: role, recruiting, interview, onboarding, and employee-service signals into role briefs, job description drafts, interview plans, scorecards, feedback summaries, onboarding checklists, and HR handoff packets without making employment decisions.
+- Medical Care Coordination Planning: appointment, visit, follow-up, referral, caregiver, patient-portal, and billing signals into appointment prep cards, symptom timelines, medication rosters, clinician question lists, follow-up trackers, referral boards, and care handoff packets without making clinical decisions.
 
 ## Boundary
 
