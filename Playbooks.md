@@ -25,6 +25,7 @@ Chinese mirror: [Playbooks zh-CN](Playbooks-zh-CN)
 - Creator Monetization Operations: audience, offer, sponsorship, affiliate, product, and revenue signals into monetization work products without publishing or making commercial commitments.
 - Customer Support Quality Review: support conversations, tickets, policies, and templates into QA scorecards, error-pattern tables, improvement packets, and recheck plans without acting on customers or employees.
 - Data Analysis Decision Support: data dictionaries, quality reports, metric definition tables, descriptive findings, experiment readouts, anomaly queues, and decision-support packets without making domain decisions.
+- Operations Execution Handoff: plans, drafts, and review notes into ready-to-execute queues, approval sheets, blocker logs, fallback notes, and evidence-capture checklists without acting on external systems.
 
 ## Boundary
 
