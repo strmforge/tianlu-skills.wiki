@@ -11,6 +11,7 @@ English home: [Home](Home)
 - [核心概念](Concepts-zh-CN)
 - [方法循环](Method-Cycle-zh-CN)
 - [仓库结构](Repository-Structure-zh-CN)
+- [产出方法](Playbooks-zh-CN)
 - [运行维护](Operations-zh-CN)
 - [贡献说明](Contributing-zh-CN)
 - [English Home](Home)
@@ -19,7 +20,8 @@ English home: [Home](Home)
 
 ```text
 tiandao = 源
-laws    = 集
+laws    = 基础法集
+playbooks = 产出法集
 index   = 序
 ```
 
@@ -46,6 +48,12 @@ index   = 序
 - 安装与供应链
 - MCP、工具与授权
 - 记忆与学习
+
+## 产出方法
+
+产出方法是面向具体成果的方法卡。它们帮助 agent 生成可审阅的有用产物，而不是把每个任务都变成 gate。
+
+当前产出方法索引：[产出方法](Playbooks-zh-CN)
 
 ## 当前整理
 

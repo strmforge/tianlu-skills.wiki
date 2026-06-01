@@ -11,6 +11,7 @@ Chinese home: [Home zh-CN](Home-zh-CN)
 - [Concepts](Concepts)
 - [Method Cycle](Method-Cycle)
 - [Repository Structure](Repository-Structure)
+- [Playbooks](Playbooks)
 - [Operations](Operations)
 - [Contributing](Contributing)
 - [Home zh-CN](Home-zh-CN)
@@ -19,7 +20,8 @@ Chinese home: [Home zh-CN](Home-zh-CN)
 
 ```text
 tiandao = source
-laws    = collection
+laws    = foundation collection
+playbooks = productive collection
 index   = order
 ```
 
@@ -46,6 +48,12 @@ See [Method Cycle](Method-Cycle) for the phase invariants.
 - Install and supply chain
 - MCP, tools, and authorization
 - Memory and learning
+
+## Productive Playbooks
+
+Productive playbooks are output-oriented method cards. They help agents produce useful reviewable artifacts without turning every task into a gate.
+
+Current playbook index: [Playbooks](Playbooks)
 
 ## Current Housekeeping
 
