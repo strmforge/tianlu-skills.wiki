@@ -31,6 +31,7 @@ Chinese mirror: [Playbooks zh-CN](Playbooks-zh-CN)
 - HR Recruiting Operations Planning: role, recruiting, interview, onboarding, and employee-service signals into role briefs, job description drafts, interview plans, scorecards, feedback summaries, onboarding checklists, and HR handoff packets without making employment decisions.
 - Medical Care Coordination Planning: appointment, visit, follow-up, referral, caregiver, patient-portal, and billing signals into appointment prep cards, symptom timelines, medication rosters, clinician question lists, follow-up trackers, referral boards, and care handoff packets without making clinical decisions.
 - Travel Itinerary Operations Planning: destination, date, budget, traveler, transport, lodging, activity, document, risk, and booking signals into trip briefs, itinerary grids, transport option tables, stay shortlists, activity shortlists, budget worksheets, risk notes, backup plans, and booking handoff packets without booking or paying.
+- Rental Housing Operations Planning: rental housing, applicant, tenant, maintenance, vendor, rent, move-in, move-out, and handoff signals into rental operations briefs, unit snapshots, application checklists, screening evidence packets, maintenance summaries, rent reminder draft queues, move-cycle checklists, and handoff packets without screening, collecting, sending, dispatching, or making legal conclusions.
 
 ## Boundary
 
