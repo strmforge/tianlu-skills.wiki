@@ -21,6 +21,10 @@ Chinese mirror: [Playbooks zh-CN](Playbooks-zh-CN)
 - Project Workstream Status Synthesis: task/status inventories, workstream maps, done-evidence checklists, stale or unknown lists, handoff drafts.
 - Sales Pipeline Operations Planning: pipeline snapshots, opportunity ledgers, qualification matrices, deal risk maps, next-step draft plans.
 - Contract Fulfillment Tracking: obligation ledgers, deliverable trackers, evidence receipt logs, gap tables, escalation queues.
+- Finance Operations Review: operating finance signals into evidence ledgers, budget variance tables, cash-flow notes, anomaly queues, and review packets.
+- Creator Monetization Operations: audience, offer, sponsorship, affiliate, product, and revenue signals into monetization work products without publishing or making commercial commitments.
+- Customer Support Quality Review: support conversations, tickets, policies, and templates into QA scorecards, error-pattern tables, improvement packets, and recheck plans without acting on customers or employees.
+- Data Analysis Decision Support: data dictionaries, quality reports, metric definition tables, descriptive findings, experiment readouts, anomaly queues, and decision-support packets without making domain decisions.
 
 ## Boundary
 
