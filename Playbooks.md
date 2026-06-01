@@ -27,6 +27,7 @@ Chinese mirror: [Playbooks zh-CN](Playbooks-zh-CN)
 - Data Analysis Decision Support: data dictionaries, quality reports, metric definition tables, descriptive findings, experiment readouts, anomaly queues, and decision-support packets without making domain decisions.
 - Operations Execution Handoff: plans, drafts, and review notes into ready-to-execute queues, approval sheets, blocker logs, fallback notes, and evidence-capture checklists without acting on external systems.
 - Learning Operations Planning: learning goals, materials, time constraints, and feedback into goal briefs, concept maps, study schedules, self-check templates, error-pattern tables, progress snapshots, and next-cycle adjustments without doing homework, exam, grading, diagnosis, or school-platform actions.
+- Local Store Operations Planning: local retail, restaurant, service, branch, or field-location signals into store snapshots, opening and closing checklists, stock watchlists, shift handoffs, review drafts, POS summaries, and next-shift plans without live system, money, customer, staff, or safety actions.
 
 ## Boundary
 
