@@ -19,6 +19,7 @@ Chinese mirror: [Playbooks zh-CN](Playbooks-zh-CN)
 - Offer And Narrative Positioning: positioning briefs, value proposition ladders, message houses, objection sheets, claim-risk flags.
 - Draft And Evidence Packet: reviewable drafts, claim-evidence tables, review queues, approval packets, non-conclusion notices.
 - Regulated Document Evidence Map: document inventories, requirement-evidence maps, gap and conflict tables, review queues, non-conclusion notices.
+- Consumer Evidence And Escalation Planning: issue intake snapshots, evidence inventories, timelines, communication logs, draft packets, timing trackers, escalation maps, official-source lookup queues, stop-line questions, and handoff packets without filing, sending, mutating accounts, or making expert conclusions.
 - Project Workstream Status Synthesis: task/status inventories, workstream maps, done-evidence checklists, stale or unknown lists, handoff drafts.
 - Sales Pipeline Operations Planning: pipeline snapshots, opportunity ledgers, qualification matrices, deal risk maps, next-step draft plans.
 - Contract Fulfillment Tracking: obligation ledgers, deliverable trackers, evidence receipt logs, gap tables, escalation queues.
