@@ -13,6 +13,7 @@ Chinese mirror: [Playbooks zh-CN](Playbooks-zh-CN)
 - Long-Form Fiction Development: premise, character sheets, world rules, conflict ladders, chapter outlines, continuity, revision notes.
 - Content Operations Planning: topic pools, angle briefs, scripts, platform variants, packaging briefs, publishing calendar drafts, performance reviews.
 - Research To Brief Synthesis: research briefs, evidence tables, hypothesis maps, risk lists, decision options, next-action plans.
+- Public Skill Recommendation Triage: source inventories, item triage tables, surface maps, local-overlap maps, extraction candidates, risk classes, review queues, and no-install receipts for public skill, plugin, command, agent-rule, or tool recommendations.
 - Experiment Design And Iteration: experiment plans, variable matrices, success and stop criteria, result reviews, next-iteration backlogs.
 - Asset Repurposing Pipeline: multi-format asset packages, source-to-variant maps, consistency checklists, review packets.
 - Feedback To Backlog Operations: feedback ledgers, problem clusters, priority queues, task packets, decision logs, close-loop drafts.
