@@ -9,6 +9,7 @@ Chinese mirror: [Playbooks zh-CN](Playbooks-zh-CN)
 ## Current Seed Playbooks
 
 - Commerce Operations Planning: opportunity reports, product page briefs, title variants, promotion plans, customer-response drafts.
+- Solo Business Lifecycle Planning: lifecycle stage maps, community and audience maps, demand evidence ledgers, manual MVP plans, first-customer packets, pricing hypotheses, marketing readiness notes, sustainable growth options, operating values cards, and minimalist review sheets without outreach, publication, payment, pricing, ad, account, compliance, revenue-promise, or system actions.
 - Marketplace Listing And Catalog Readiness Planning: listing readiness briefs, category and attribute matrices, product-data field maps, title variants, media checklists, claim ledgers, publication handoffs, and listing improvement backlogs without publishing, mutating catalog data, changing prices, committing inventory, launching ads, or making platform compliance conclusions.
 - Long-Form Fiction Development: premise, character sheets, world rules, conflict ladders, chapter outlines, continuity, revision notes.
 - Content Operations Planning: topic pools, angle briefs, scripts, platform variants, packaging briefs, publishing calendar drafts, performance reviews.
